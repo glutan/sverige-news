@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-11-28T09:53:36.432730+00:00",
+  "generated_at": "2026-11-28T17:59:13.258454+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "3123dc381b5e3abf",
+          "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
+          "summary": "From accusations of betrayal to fears for the future, The Local's readers had strong reactions to the Centre Party's decision to back Ulf Kristersson as prime minister.",
+          "link": "https://www.thelocal.se/20261128/betrayal-beyond-comprehension-readers-react-to-swedens-centre-party-u-turn",
+          "source": "The Local Sweden",
+          "published": "2026-11-28T15:31:19+00:00"
+        },
         {
           "id": "8ae267a8200e99a9",
           "title": "Opinion: Sweden's Social Democrats can't run on nostalgia forever",
@@ -157,14 +165,6 @@
           "link": "https://www.thelocal.se/20261118/church-chapter-pauses-investigation-into-swedish-pms-wife-birgitta-ed",
           "source": "The Local Sweden",
           "published": "2026-11-18T13:30:56+00:00"
-        },
-        {
-          "id": "bc378a387471c2bf",
-          "title": "Sweden's Moderates overtake Social Democrats for first time in ten years",
-          "summary": "The right-wing Moderate Party has scored higher than the Social Democrats in an opinion poll for the first time in more than ten years as voters tire of the long wait to agree on a government.",
-          "link": "https://www.thelocal.se/20261118/swedens-moderates-overtake-social-democrats-for-first-time-in-ten-years",
-          "source": "The Local Sweden",
-          "published": "2026-11-18T11:49:45+00:00"
         }
       ]
     },
