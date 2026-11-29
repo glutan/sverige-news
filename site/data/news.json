@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-11-29T16:46:20.915026+00:00",
+  "generated_at": "2026-11-29T23:46:19.111319+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "efb20f8f5f29adba",
+          "title": "Sweden's outgoing PM secures key backing from Centre Party",
+          "summary": "Sweden's outgoing conservative prime minister received key backing from the Centre Party on Sunday for a second term with a new four-party minority coalition.",
+          "link": "https://www.thelocal.se/20261129/swedens-outgoing-pm-secures-key-backing-from-centre-party",
+          "source": "The Local Sweden",
+          "published": "2026-11-29T18:34:29+00:00"
+        },
         {
           "id": "3123dc381b5e3abf",
           "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
@@ -157,14 +165,6 @@
           "link": "https://www.thelocal.se/20261119/eight-reasons-why-swedens-left-party-has-an-attitude-problem",
           "source": "The Local Sweden",
           "published": "2026-11-19T14:05:04+00:00"
-        },
-        {
-          "id": "947bfc6eb5febac6",
-          "title": "Church chapter pauses investigation into Swedish PM's wife",
-          "summary": "The Chapter of the Diocese of Strängnäs is pausing its investigation into whether Birgitta Ed, the wife of acting Prime Minister Ulf Kristersson, is suitable to serve as a priest after questions surfaced about volunteers for her foundation receiving plum government jobs.",
-          "link": "https://www.thelocal.se/20261118/church-chapter-pauses-investigation-into-swedish-pms-wife-birgitta-ed",
-          "source": "The Local Sweden",
-          "published": "2026-11-18T13:30:56+00:00"
         }
       ]
     },
