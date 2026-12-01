@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:54:14.847778+00:00",
+  "generated_at": "2026-12-01T10:26:34.539992+00:00",
   "categories": [
     {
       "id": "politics",
@@ -174,6 +174,14 @@
       "count": 20,
       "articles": [
         {
+          "id": "7d1e5b25b5ae1626",
+          "title": "'Getting weaker every day': Seriously ill Briton awaits deportation from Sweden",
+          "summary": "A British national has told The Local's Richard Orange that his fear of deportation after missing the deadline to apply for post-Brexit residency is casting a shadow over what he believes could be his last months alive.",
+          "link": "https://www.thelocal.se/20261201/getting-weaker-every-day-seriously-ill-briton-awaits-deportation-from-sweden",
+          "source": "The Local Sweden",
+          "published": "2026-12-01T07:39:10+00:00"
+        },
+        {
           "id": "9fb1f84b58e703cd",
           "title": "What will a new Kristersson-led government mean for foreigners in Sweden?",
           "summary": "Will Ulf Kristersson's next government be Alliance 3 – a return to the pro-business, pro-immigration approach of the government Sweden had between 2006 and 2014 – or will it be Tidö 2, with yet another round of anti-immigration legislation? Here's what we know so far.",
@@ -316,14 +324,6 @@
           "link": "https://www.thelocal.se/20261024/inside-sweden-why-force-foreigners-to-leave-sweden-to-change-their-residency-permit",
           "source": "The Local Sweden",
           "published": "2026-10-24T12:02:16+00:00"
-        },
-        {
-          "id": "818be6d9b45a0d4a",
-          "title": "Sweden's centre-left bloc agrees on plan to halt teen deportations",
-          "summary": "Sweden's centre-left parties have reached an agreement on how to draft a emergency law halting so-called \"teenage deportations\".",
-          "link": "https://www.thelocal.se/20261022/swedens-centre-left-bloc-agrees-on-plan-to-halt-teen-deportations",
-          "source": "The Local Sweden",
-          "published": "2026-10-22T13:31:35+00:00"
         },
         {
           "id": "236280428f6c19ba",
