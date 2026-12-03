@@ -1,11 +1,43 @@
 {
-  "generated_at": "2026-12-02T10:18:36.848559+00:00",
+  "generated_at": "2026-12-03T14:39:13.404176+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "7782d989029954cb",
+          "title": "What is the 'Danish model' of political agreements Sweden wants to copy?",
+          "summary": "Denmark’s 150-year-old tradition of cross-party political agreements allows parties to strike deals that apply across governments and across political blocs. Sweden's PM says he wants to emulate the system. How does it work, and what are the pros and cons?",
+          "link": "https://www.thelocal.se/20261203/what-is-the-danish-model-of-political-agreements",
+          "source": "The Local Sweden",
+          "published": "2026-12-03T12:02:20+00:00"
+        },
+        {
+          "id": "6534a9b33e49d7f5",
+          "title": "Gothenburg's red-green coalition cuts ties with Centre Party over national right-wing shift",
+          "summary": "The centre-left coalition governing Gothenburg has ended its cooperation with the Centre Party after the latter at the national level decided to join a government which is likely to be dependent on the Sweden Democrats.",
+          "link": "https://www.thelocal.se/20261203/gothenburgs-red-green-coalition-cuts-ties-with-centre-party-over-national-right-wing-shift",
+          "source": "The Local Sweden",
+          "published": "2026-12-03T09:41:47+00:00"
+        },
+        {
+          "id": "d648b3411e5b21bd",
+          "title": "Swedish 'Centre Party sources' say secret shift to the right was planned before election",
+          "summary": "Several anonymous Centre Party sources have told Swedish newspaper Aftonbladet that a key party figure was strategising for a Sweden Democrat-dependent government as early as the spring.",
+          "link": "https://www.thelocal.se/20261202/swedish-centre-party-sources-say-secret-shift-to-the-right-was-planned-before-election",
+          "source": "The Local Sweden",
+          "published": "2026-12-02T15:34:29+00:00"
+        },
+        {
+          "id": "3b312b9b8c9b21b6",
+          "title": "Swedish government reshuffle: Who could be ministers in Kristersson's new coalition?",
+          "summary": "Prime Minister Ulf Kristersson is set to present his new government on Friday – and we're expecting a major reshuffle.",
+          "link": "https://www.thelocal.se/20261202/swedish-government-reshuffle-who-could-be-ministers-in-kristerssons-new-coalition",
+          "source": "The Local Sweden",
+          "published": "2026-12-02T13:40:43+00:00"
+        },
         {
           "id": "b3641e5279f8da28",
           "title": "Swedish MPs elect outgoing PM Ulf Kristersson as new prime minister",
@@ -125,38 +157,6 @@
           "link": "https://www.thelocal.se/20261123/explainer-whats-in-the-last-chance-offer-to-swedens-left-party",
           "source": "The Local Sweden",
           "published": "2026-11-23T13:37:56+00:00"
-        },
-        {
-          "id": "7037ab9e1026ab61",
-          "title": "Centre Party districts open to talks on forming right-wing Swedish government",
-          "summary": "Centre Party heavyweights have said they are open to negotiations over a right-wing government after the party's deputy leader gave the Left Party one day to accept a final offer.",
-          "link": "https://www.thelocal.se/20261123/centre-partys-largest-district-opens-up-to-launching-talks-on-right-wing-swedish-government",
-          "source": "The Local Sweden",
-          "published": "2026-11-23T10:27:19+00:00"
-        },
-        {
-          "id": "5e83f134c1433706",
-          "title": "EU proposes tax on Big Tech to boost budget",
-          "summary": "The EU put forward plans to tax the world's biggest digital companies to fund its next budget Saturday, as it seeks to bridge divisions among member states over the bloc's long-term funding.",
-          "link": "https://www.thelocal.se/20261121/eu-proposes-tax-on-big-tech-to-boost-budget",
-          "source": "The Local Sweden",
-          "published": "2026-11-21T13:01:56+00:00"
-        },
-        {
-          "id": "d71b57a1e7c13e5d",
-          "title": "'Shameful': Swedish citizenship applicants outraged by 'pairing' deal",
-          "summary": "Sweden's parliamentary leaders have agreed on a new 'pairing' agreement to allow MPs to be absent for votes without changing the chamber balance. But for those who were caught in the crossfire of the previous agreement's collapse, the most important element is missing.",
-          "link": "https://www.thelocal.se/20261120/shameful-swedish-citizenship-applicants-outraged-by-pairing-deal",
-          "source": "The Local Sweden",
-          "published": "2026-11-20T14:23:28+00:00"
-        },
-        {
-          "id": "518f498e2add384b",
-          "title": "Sweden's Centre and Left parties blame each other as round-the-clock talks end in deadlock",
-          "summary": "Negotiations between Sweden's so-called 'red-green' parties remained deadlocked on Friday afternoon, as the four parties continued talks on forming a new government under tight time constraints at an undisclosed location.",
-          "link": "https://www.thelocal.se/20261120/leaders-of-swedens-red-green-parties-in-round-the-clock-talks-at-undisclosed-location",
-          "source": "The Local Sweden",
-          "published": "2026-11-20T11:26:42+00:00"
         },
         {
           "id": "f246d911ea5a7a30",
@@ -341,6 +341,14 @@
       "count": 20,
       "articles": [
         {
+          "id": "6534a9b33e49d7f5",
+          "title": "Gothenburg's red-green coalition cuts ties with Centre Party over national right-wing shift",
+          "summary": "The centre-left coalition governing Gothenburg has ended its cooperation with the Centre Party after the latter at the national level decided to join a government which is likely to be dependent on the Sweden Democrats.",
+          "link": "https://www.thelocal.se/20261203/gothenburgs-red-green-coalition-cuts-ties-with-centre-party-over-national-right-wing-shift",
+          "source": "The Local Sweden",
+          "published": "2026-12-03T09:41:47+00:00"
+        },
+        {
           "id": "e3449f0e7050d27e",
           "title": "Centre-left holds on to power in Stockholm, Gothenburg and Malmö",
           "summary": "The balance of power looks set to hold in the country's three largest municipalities, all of which are governed by centre-left coalitions.",
@@ -467,14 +475,6 @@
           "link": "https://www.thelocal.se/20221124/christmas-in-sweden-the-10-best-julbord-spreads-in-the-gothenburg-area",
           "source": "The Local Sweden",
           "published": "2022-11-24T10:10:49+00:00"
-        },
-        {
-          "id": "07948fb36c8654f5",
-          "title": "Why is 'everyone called Glenn' in Gothenburg?",
-          "summary": "We find out if everyone in Gothenburg is really called Glenn and where the old joke comes from.",
-          "link": "https://www.thelocal.se/20210604/why-is-everyone-called-glenn-in-gothenburg",
-          "source": "The Local Sweden",
-          "published": "2021-06-04T14:36:28+00:00"
         },
         {
           "id": "8cc2ac08f04bcdb6",
