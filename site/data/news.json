@@ -1,17 +1,186 @@
 {
-  "generated_at": "2026-12-04T08:53:28.514347+00:00",
+  "generated_at": "2026-12-04T18:47:11.482833+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
-      "count": 0,
-      "articles": []
+      "count": 20,
+      "articles": [
+        {
+          "id": "2b3b92ae02f4c2bb",
+          "title": "Who is Benjamin Dousa, Sweden's new migration minister?",
+          "summary": "Benjamin Dousa has said his priorities as migration minister are to keep the Tidö government's migration reforms in place, to end teen deportations, and to make it easier to attract skilled workers. Here's what you need to know about him.",
+          "link": "https://www.thelocal.se/20261204/who-is-benjamin-dousa-swedens-new-migration-minister",
+          "source": "The Local Sweden",
+          "published": "2026-12-04T13:43:45+00:00"
+        },
+        {
+          "id": "5b5ac37de0edf7c0",
+          "title": "KEY POINTS: What's in the programme for Sweden's new government?",
+          "summary": "\"This term of office will not be like the last one,\" Sweden's prime minister, Ulf Kristersson, said as he announced the policy programme for his second term. Here are the key proposals.",
+          "link": "https://www.thelocal.se/20261204/key-points-whats-in-the-programme-for-swedens-new-government",
+          "source": "The Local Sweden",
+          "published": "2026-12-04T10:35:32+00:00"
+        },
+        {
+          "id": "7a5898467007a743",
+          "title": "Trade minister Benjamin Dousa appointed Sweden's new migration minister",
+          "summary": "Moderate Party MP Benjamin Dousa is Sweden's new migration minister, Centre Party MP Niels Paarup-Petersen is culture minister, and the former migration minister, Johan Forssell, is returning to his previous job as trade minister. Here are the ministers in Sweden's new government.",
+          "link": "https://www.thelocal.se/20261204/trade-minister-benjamin-dousa-appointed-swedens-new-migration-minister",
+          "source": "The Local Sweden",
+          "published": "2026-12-04T08:40:43+00:00"
+        },
+        {
+          "id": "eca81354b4b96dbf",
+          "title": "What we know so far about Sweden's 2027 budget",
+          "summary": "Moderate Prime Minister Ulf Kristersson's new centre-right minority government will face its first major test soon, with the upcoming parliamentary vote on the budget for 2027. What do we know about what's on the table?",
+          "link": "https://www.thelocal.se/20261203/what-we-know-so-far-about-swedens-2027-budget",
+          "source": "The Local Sweden",
+          "published": "2026-12-03T15:13:15+00:00"
+        },
+        {
+          "id": "7782d989029954cb",
+          "title": "What is the 'Danish model' of political agreements Sweden wants to copy?",
+          "summary": "Denmark’s 150-year-old tradition of cross-party political agreements allows parties to strike deals that apply across governments and across political blocs. Sweden's PM says he wants to emulate the system. How does it work, and what are the pros and cons?",
+          "link": "https://www.thelocal.se/20261203/what-is-the-danish-model-of-political-agreements",
+          "source": "The Local Sweden",
+          "published": "2026-12-03T12:02:20+00:00"
+        },
+        {
+          "id": "6534a9b33e49d7f5",
+          "title": "Gothenburg's red-green coalition cuts ties with Centre Party over national right-wing shift",
+          "summary": "The centre-left coalition governing Gothenburg has ended its cooperation with the Centre Party after the latter at the national level decided to join a government which is likely to be dependent on the Sweden Democrats.",
+          "link": "https://www.thelocal.se/20261203/gothenburgs-red-green-coalition-cuts-ties-with-centre-party-over-national-right-wing-shift",
+          "source": "The Local Sweden",
+          "published": "2026-12-03T09:41:47+00:00"
+        },
+        {
+          "id": "d648b3411e5b21bd",
+          "title": "Swedish 'Centre Party sources' say secret shift to the right was planned before election",
+          "summary": "Several anonymous Centre Party sources have told Swedish newspaper Aftonbladet that a key party figure was strategising for a Sweden Democrat-dependent government as early as the spring.",
+          "link": "https://www.thelocal.se/20261202/swedish-centre-party-sources-say-secret-shift-to-the-right-was-planned-before-election",
+          "source": "The Local Sweden",
+          "published": "2026-12-02T15:34:29+00:00"
+        },
+        {
+          "id": "3b312b9b8c9b21b6",
+          "title": "Swedish government reshuffle: Who could be ministers in Kristersson's new coalition?",
+          "summary": "Prime Minister Ulf Kristersson is set to present his new government on Friday – and we're expecting a major reshuffle.",
+          "link": "https://www.thelocal.se/20261202/swedish-government-reshuffle-who-could-be-ministers-in-kristerssons-new-coalition",
+          "source": "The Local Sweden",
+          "published": "2026-12-02T13:40:43+00:00"
+        },
+        {
+          "id": "b3641e5279f8da28",
+          "title": "Swedish MPs elect outgoing PM Ulf Kristersson as new prime minister",
+          "summary": "Lawmakers in Sweden on Monday elected outgoing Prime Minister Ulf Kristersson to a second term at the head of a new centre-right minority coalition, almost three months after the country’s general election.",
+          "link": "https://www.thelocal.se/20261130/swedish-mps-elect-outgoing-pm-ulf-kristersson-as-new-prime-minister",
+          "source": "The Local Sweden",
+          "published": "2026-11-30T13:25:34+00:00"
+        },
+        {
+          "id": "38992e2f5d06e5d8",
+          "title": "Sweden's centre-right leaders promise 'cooperative government for growth and welfare'",
+          "summary": "Moderate Party leader Ulf Kristersson, who was voted back in as prime minister on Monday, has pledged to make his four-party coalition 'a cooperative government for growth and welfare'.",
+          "link": "https://www.thelocal.se/20261130/swedens-centre-right-leaders-promise-cooperative-government-for-growth-and-welfare",
+          "source": "The Local Sweden",
+          "published": "2026-11-30T12:04:59+00:00"
+        },
+        {
+          "id": "9fb1f84b58e703cd",
+          "title": "What will a new Kristersson-led government mean for foreigners in Sweden?",
+          "summary": "Will Ulf Kristersson's next government be Alliance 3 – a return to the pro-business, pro-immigration approach of the government Sweden had between 2006 and 2014 – or will it be Tidö 2, with yet another round of anti-immigration legislation? Here's what we know so far.",
+          "link": "https://www.thelocal.se/20261130/what-will-a-new-kristersson-led-government-mean-for-foreigners-in-sweden",
+          "source": "The Local Sweden",
+          "published": "2026-11-30T09:57:30+00:00"
+        },
+        {
+          "id": "e031b6d69204d848",
+          "title": "Social Democrats' Magdalena Andersson says she has no plans to resign",
+          "summary": "The Social Democrats' leader Magdalena Andersson has vowed to continue as leader following her failure to form a government despite the parties that backed her in the election winning a majority.",
+          "link": "https://www.thelocal.se/20261130/no-current-plans-for-social-democrat-leader-magdalena-andersson-to-resign",
+          "source": "The Local Sweden",
+          "published": "2026-11-30T09:47:03+00:00"
+        },
+        {
+          "id": "efb20f8f5f29adba",
+          "title": "Sweden's outgoing PM secures key backing from Centre Party",
+          "summary": "Sweden's outgoing conservative prime minister received key backing from the Centre Party on Sunday for a second term with a new four-party minority coalition.",
+          "link": "https://www.thelocal.se/20261129/swedens-outgoing-pm-secures-key-backing-from-centre-party",
+          "source": "The Local Sweden",
+          "published": "2026-11-29T18:34:29+00:00"
+        },
+        {
+          "id": "3123dc381b5e3abf",
+          "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
+          "summary": "From accusations of betrayal to fears for the future, The Local's readers had strong reactions to the Centre Party's decision to back Ulf Kristersson as prime minister.",
+          "link": "https://www.thelocal.se/20261128/betrayal-beyond-comprehension-readers-react-to-swedens-centre-party-u-turn",
+          "source": "The Local Sweden",
+          "published": "2026-11-28T15:31:19+00:00"
+        },
+        {
+          "id": "8ae267a8200e99a9",
+          "title": "Opinion: Sweden's Social Democrats can't run on nostalgia forever",
+          "summary": "Sweden's Social Democrats had a terrible election, destroyed by nostalgia for their age of dominance. If they lose power, will they learn the lessons, asks James Savage.",
+          "link": "https://www.thelocal.se/20261127/opinion-swedens-social-democrats-cant-run-on-nostalgia-forever",
+          "source": "The Local Sweden",
+          "published": "2026-11-27T15:58:31+00:00"
+        },
+        {
+          "id": "1ed5ac7d3d34be03",
+          "title": "What needs to happen for Ulf Kristersson to become Swedish PM (again)?",
+          "summary": "The leadership of Sweden's Centre Party has switched political sides and is now supporting Moderate leader Ulf Kristersson, not Social Democratic leader Magdalena Andersson, for prime minister. Does that mean it's a done deal?",
+          "link": "https://www.thelocal.se/20261127/what-needs-to-happen-for-ulf-kristersson-to-become-swedish-pm-again",
+          "source": "The Local Sweden",
+          "published": "2026-11-27T11:05:32+00:00"
+        },
+        {
+          "id": "d075631e36212e17",
+          "title": "Swedish MPs set to vote on Ulf Kristersson as right-wing PM on Monday",
+          "summary": "Sweden's parliament will vote whether to give Prime Minister Ulf Kristersson a new four-year mandate on November 30th after inconclusive elections.",
+          "link": "https://www.thelocal.se/20261124/swedish-mps-set-to-vote-on-ulf-kristersson-as-right-wing-pm-on-monday",
+          "source": "The Local Sweden",
+          "published": "2026-11-24T19:47:09+00:00"
+        },
+        {
+          "id": "c8a663995a0112e2",
+          "title": "'Time to fight': Swedish Centre Party councillor blasts move for Kristersson deal",
+          "summary": "Christian Widlund, a city councillor for the Centre Party, who is one of the most outspoken opponents of his party being in a government dependent on the far-right Sweden Democrats, has told The Local there will be \"uproar\" if party backs Ulf Kristersson as PM.",
+          "link": "https://www.thelocal.se/20261124/time-to-fight-swedish-centre-party-councillor-blasts-move-for-kristersson-deal",
+          "source": "The Local Sweden",
+          "published": "2026-11-24T16:14:18+00:00"
+        },
+        {
+          "id": "4489313895ee9965",
+          "title": "Sweden's Moderate leader Ulf Kristersson 'prepared' to face prime ministerial vote",
+          "summary": "Moderate Party Ulf Kristersson has informed the speaker of parliament that he is ready for a vote on becoming prime minister.",
+          "link": "https://www.thelocal.se/20261124/swedens-moderate-leader-ulf-kristersson-prepared-to-face-prime-ministerial-vote",
+          "source": "The Local Sweden",
+          "published": "2026-11-24T10:42:26+00:00"
+        },
+        {
+          "id": "f246d911ea5a7a30",
+          "title": "Eight ways to influence politics in Sweden without being a citizen",
+          "summary": "It's easy to feel isolated from the political process, especially as a foreigner living in another country. But even if you’re not a Swedish citizen, it’s still possible for you to get involved in politics here.",
+          "link": "https://www.thelocal.se/20241108/eight-ways-to-get-involved-in-politics-in-sweden-without-being-a-citizen",
+          "source": "The Local Sweden",
+          "published": "2024-11-08T05:39:37+00:00"
+        }
+      ]
     },
     {
       "id": "immigration",
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "2b3b92ae02f4c2bb",
+          "title": "Who is Benjamin Dousa, Sweden's new migration minister?",
+          "summary": "Benjamin Dousa has said his priorities as migration minister are to keep the Tidö government's migration reforms in place, to end teen deportations, and to make it easier to attract skilled workers. Here's what you need to know about him.",
+          "link": "https://www.thelocal.se/20261204/who-is-benjamin-dousa-swedens-new-migration-minister",
+          "source": "The Local Sweden",
+          "published": "2026-12-04T13:43:45+00:00"
+        },
         {
           "id": "7d1e5b25b5ae1626",
           "title": "'Getting weaker every day': Seriously ill Briton awaits deportation from Sweden",
@@ -155,14 +324,6 @@
           "link": "https://www.thelocal.se/20261029/hes-the-reason-im-here-british-dad-fights-to-stay-in-sweden-with-baby-son",
           "source": "The Local Sweden",
           "published": "2026-10-29T11:17:25+00:00"
-        },
-        {
-          "id": "33c4a1da9e86743c",
-          "title": "Inside Sweden: Why force foreigners to leave Sweden to change their residency permit?",
-          "summary": "Richard Orange suggests that Sweden should stop splitting couples and families by forcing people to leave Sweden when applying for residency on new grounds, before running through the week's news.",
-          "link": "https://www.thelocal.se/20261024/inside-sweden-why-force-foreigners-to-leave-sweden-to-change-their-residency-permit",
-          "source": "The Local Sweden",
-          "published": "2026-10-24T12:02:16+00:00"
         },
         {
           "id": "236280428f6c19ba",
