@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-07T14:47:26.099062+00:00",
+  "generated_at": "2026-12-08T04:50:44.374712+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "85b8bbdd0a2f5506",
+          "title": "Swedish foreign minister was home alone with her children during break-in",
+          "summary": "Sweden's new foreign minister, Ebba Busch, said that a man broke into her house over the weekend while she was home alone with her two children.",
+          "link": "https://www.thelocal.se/20261207/swedish-foreign-minister-was-home-alone-with-her-children-during-break-in",
+          "source": "The Local Sweden",
+          "published": "2026-12-07T20:11:35+00:00"
+        },
         {
           "id": "0ac292a262742efb",
           "title": "Tell us: What do you think of Sweden's new government?",
@@ -149,14 +157,6 @@
           "link": "https://www.thelocal.se/20261127/opinion-swedens-social-democrats-cant-run-on-nostalgia-forever",
           "source": "The Local Sweden",
           "published": "2026-11-27T15:58:31+00:00"
-        },
-        {
-          "id": "1ed5ac7d3d34be03",
-          "title": "What needs to happen for Ulf Kristersson to become Swedish PM (again)?",
-          "summary": "The leadership of Sweden's Centre Party has switched political sides and is now supporting Moderate leader Ulf Kristersson, not Social Democratic leader Magdalena Andersson, for prime minister. Does that mean it's a done deal?",
-          "link": "https://www.thelocal.se/20261127/what-needs-to-happen-for-ulf-kristersson-to-become-swedish-pm-again",
-          "source": "The Local Sweden",
-          "published": "2026-11-27T11:05:32+00:00"
         },
         {
           "id": "f246d911ea5a7a30",
