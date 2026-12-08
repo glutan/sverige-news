@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:50:44.374712+00:00",
+  "generated_at": "2026-12-08T17:48:24.702948+00:00",
   "categories": [
     {
       "id": "politics",
@@ -7,20 +7,28 @@
       "count": 20,
       "articles": [
         {
+          "id": "40a26db7815fa35c",
+          "title": "'It feels so anti-democratic': The Local's readers on Sweden's new government",
+          "summary": "A majority of those who answered our reader survey are unhappy with Sweden's new government, with many arguing the way it took power was undemocratic and a fraud on voters, and others worrying that the Sweden Democrats' continuing influence is bad news for foreigners.",
+          "link": "https://www.thelocal.se/20261208/it-feels-so-anti-democratic-the-locals-readers-on-swedens-new-government",
+          "source": "The Local Sweden",
+          "published": "2026-12-08T08:52:03+00:00"
+        },
+        {
+          "id": "f6e28fd27862e454",
+          "title": "New poll leaves Sweden's Centre Party dangerously close to parliamentary threshold",
+          "summary": "Following the Centre Party's change of sides as the new members of the centre-right government, the party has lost ground and is hovering just above the parliamentary threshold, according to a new poll.",
+          "link": "https://www.thelocal.se/20261208/new-poll-leaves-swedens-centre-party-dangerously-close-to-parliamentary-threshold",
+          "source": "The Local Sweden",
+          "published": "2026-12-08T07:51:35+00:00"
+        },
+        {
           "id": "85b8bbdd0a2f5506",
           "title": "Swedish foreign minister was home alone with her children during break-in",
           "summary": "Sweden's new foreign minister, Ebba Busch, said that a man broke into her house over the weekend while she was home alone with her two children.",
           "link": "https://www.thelocal.se/20261207/swedish-foreign-minister-was-home-alone-with-her-children-during-break-in",
           "source": "The Local Sweden",
           "published": "2026-12-07T20:11:35+00:00"
-        },
-        {
-          "id": "0ac292a262742efb",
-          "title": "Tell us: What do you think of Sweden's new government?",
-          "summary": "Prime Minister Ulf Kristersson has taken office again, presented his ministers, outlined his policies, and is trying to get his first budget through parliament. But we want to know how foreigners in Sweden feel about the new government.",
-          "link": "https://www.thelocal.se/20261207/tell-us-what-do-you-think-of-swedens-new-government",
-          "source": "The Local Sweden",
-          "published": "2026-12-07T10:58:18+00:00"
         },
         {
           "id": "6b8bde2e9bbfae2d",
@@ -151,14 +159,6 @@
           "published": "2026-11-28T15:31:19+00:00"
         },
         {
-          "id": "8ae267a8200e99a9",
-          "title": "Opinion: Sweden's Social Democrats can't run on nostalgia forever",
-          "summary": "Sweden's Social Democrats had a terrible election, destroyed by nostalgia for their age of dominance. If they lose power, will they learn the lessons, asks James Savage.",
-          "link": "https://www.thelocal.se/20261127/opinion-swedens-social-democrats-cant-run-on-nostalgia-forever",
-          "source": "The Local Sweden",
-          "published": "2026-11-27T15:58:31+00:00"
-        },
-        {
           "id": "f246d911ea5a7a30",
           "title": "Eight ways to influence politics in Sweden without being a citizen",
           "summary": "It's easy to feel isolated from the political process, especially as a foreigner living in another country. But even if you’re not a Swedish citizen, it’s still possible for you to get involved in politics here.",
@@ -222,8 +222,8 @@
           "published": "2026-11-23T14:29:15+00:00"
         },
         {
-          "id": "cec187c661c6d11a",
-          "title": "'No idea why': Foreigners in Sweden face investigations into revoking permanent residency",
+          "id": "1c46ae01ba5e21d4",
+          "title": "'I was given no reason': Foreigners in Sweden face investigations into revoking permanent residency",
           "summary": "More and more foreigners in Sweden are being sent letters from the Migration Agency warning that their permanent residence permits could be revoked. We spoke to some of them and asked lawyers and the Migration Agency why this is happening.",
           "link": "https://www.thelocal.se/20261120/no-idea-why-foreigners-in-sweden-face-investigations-into-revoking-permanent-residency",
           "source": "The Local Sweden",
