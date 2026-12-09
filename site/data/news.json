@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-09T03:22:12.259959+00:00",
+  "generated_at": "2026-12-09T17:41:22.344892+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "1b90a4044b8fc452",
+          "title": "What do we know about Sweden's 2027 budget?",
+          "summary": "Sweden's new centre-right government successfully passed its 2027 budget, thanks to support from the far-right. What's in it?",
+          "link": "https://www.thelocal.se/20261209/what-do-we-know-about-swedens-2027-budget",
+          "source": "The Local Sweden",
+          "published": "2026-12-09T10:59:55+00:00"
+        },
         {
           "id": "40a26db7815fa35c",
           "title": "'It feels so anti-democratic': The Local's readers on Sweden's new government",
@@ -149,14 +157,6 @@
           "link": "https://www.thelocal.se/20261129/swedens-outgoing-pm-secures-key-backing-from-centre-party",
           "source": "The Local Sweden",
           "published": "2026-11-29T18:34:29+00:00"
-        },
-        {
-          "id": "3123dc381b5e3abf",
-          "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
-          "summary": "From accusations of betrayal to fears for the future, The Local's readers had strong reactions to the Centre Party's decision to back Ulf Kristersson as prime minister.",
-          "link": "https://www.thelocal.se/20261128/betrayal-beyond-comprehension-readers-react-to-swedens-centre-party-u-turn",
-          "source": "The Local Sweden",
-          "published": "2026-11-28T15:31:19+00:00"
         },
         {
           "id": "f246d911ea5a7a30",
