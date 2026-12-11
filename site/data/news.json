@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:24:07.747864+00:00",
+  "generated_at": "2026-12-11T01:12:37.223775+00:00",
   "categories": [
     {
       "id": "politics",
@@ -111,14 +111,6 @@
           "published": "2026-12-02T15:34:29+00:00"
         },
         {
-          "id": "3b312b9b8c9b21b6",
-          "title": "Swedish government reshuffle: Who could be ministers in Kristersson's new coalition?",
-          "summary": "Prime Minister Ulf Kristersson is set to present his new government on Friday – and we're expecting a major reshuffle.",
-          "link": "https://www.thelocal.se/20261202/swedish-government-reshuffle-who-could-be-ministers-in-kristerssons-new-coalition",
-          "source": "The Local Sweden",
-          "published": "2026-12-02T13:40:43+00:00"
-        },
-        {
           "id": "b3641e5279f8da28",
           "title": "Swedish MPs elect outgoing PM Ulf Kristersson as new prime minister",
           "summary": "Lawmakers in Sweden on Monday elected outgoing Prime Minister Ulf Kristersson to a second term at the head of a new centre-right minority coalition, almost three months after the country’s general election.",
@@ -159,6 +151,14 @@
           "published": "2026-11-29T18:34:29+00:00"
         },
         {
+          "id": "3123dc381b5e3abf",
+          "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
+          "summary": "From accusations of betrayal to fears for the future, The Local's readers had strong reactions to the Centre Party's decision to back Ulf Kristersson as prime minister.",
+          "link": "https://www.thelocal.se/20261128/betrayal-beyond-comprehension-readers-react-to-swedens-centre-party-u-turn",
+          "source": "The Local Sweden",
+          "published": "2026-11-28T15:31:19+00:00"
+        },
+        {
           "id": "f246d911ea5a7a30",
           "title": "Eight ways to influence politics in Sweden without being a citizen",
           "summary": "It's easy to feel isolated from the political process, especially as a foreigner living in another country. But even if you’re not a Swedish citizen, it’s still possible for you to get involved in politics here.",
@@ -173,6 +173,14 @@
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "3ea9258ce214c507",
+          "title": "Sweden's 2027 refugee placements: Where 1,600 new arrivals will live",
+          "summary": "The Swedish Migration Agency has determined how many newly arrived refugees will be assigned to each municipality next year, using a new system that gives municipalities greater influence over how many people they receive.",
+          "link": "https://www.thelocal.se/20261210/swedens-2027-refugee-placements-where-1600-new-arrivals-will-live",
+          "source": "The Local Sweden",
+          "published": "2026-12-10T14:13:57+00:00"
+        },
         {
           "id": "2b3b92ae02f4c2bb",
           "title": "Who is Benjamin Dousa, Sweden's new migration minister?",
@@ -212,14 +220,6 @@
           "link": "https://www.thelocal.se/20261127/what-should-you-do-if-youre-told-your-swedish-permanent-residency-could-be-revoked",
           "source": "The Local Sweden",
           "published": "2026-11-27T09:50:11+00:00"
-        },
-        {
-          "id": "810afb6c7b551b9e",
-          "title": "Swedish parties pledge citizenship transition rules in final offer to Left Party",
-          "summary": "The Social Democrats, Green Party and Centre Party have agreed to bring back transitional rules for citizenship in one of the 18 policy proposals offered to the Left Party as part of the price for backing Social Democrat leader Magdalena Andersson as prime minister.",
-          "link": "https://www.thelocal.se/20261123/swedish-parties-pledge-citizenship-transition-rules-in-final-offer-to-left-party",
-          "source": "The Local Sweden",
-          "published": "2026-11-23T14:29:15+00:00"
         },
         {
           "id": "1c46ae01ba5e21d4",
@@ -286,14 +286,6 @@
           "published": "2026-11-12T09:46:23+00:00"
         },
         {
-          "id": "38999c4fe3c0c8da",
-          "title": "Parliament to vote on revoking citizenship for 'crimes that harm Sweden's vital interests'",
-          "summary": "Sweden's parliament is set to vote on Wednesday to change the constitution to make it possible for dual citizens convicted of 'crimes that seriously harm Sweden's vital interests' to be stripped of their Swedish citizenship.",
-          "link": "https://www.thelocal.se/20261110/parliament-to-vote-on-revoking-citizenship-for-crimes-that-harm-swedens-vital-interests",
-          "source": "The Local Sweden",
-          "published": "2026-11-10T12:41:20+00:00"
-        },
-        {
           "id": "0859a9498a911921",
           "title": "Why is it taking five years to develop language tests for Swedish citizenship?",
           "summary": "Eighteen months after Stockholm University was instructed to develop language tests for citizenship, it has finally hired a project manager. Lars Bokander told The Local that when it comes to developing test items, he is \"more or less starting from scratch\".",
@@ -324,6 +316,14 @@
           "link": "https://www.thelocal.se/20261029/hes-the-reason-im-here-british-dad-fights-to-stay-in-sweden-with-baby-son",
           "source": "The Local Sweden",
           "published": "2026-10-29T11:17:25+00:00"
+        },
+        {
+          "id": "33c4a1da9e86743c",
+          "title": "Inside Sweden: Why force foreigners to leave Sweden to change their residency permit?",
+          "summary": "Richard Orange suggests that Sweden should stop splitting couples and families by forcing people to leave Sweden when applying for residency on new grounds, before running through the week's news.",
+          "link": "https://www.thelocal.se/20261024/inside-sweden-why-force-foreigners-to-leave-sweden-to-change-their-residency-permit",
+          "source": "The Local Sweden",
+          "published": "2026-10-24T12:02:16+00:00"
         },
         {
           "id": "236280428f6c19ba",
