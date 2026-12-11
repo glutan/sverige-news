@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-11T01:12:37.223775+00:00",
+  "generated_at": "2026-12-11T17:44:39.025573+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "25fbf941875999f3",
+          "title": "Sweden Democrats urge Social Democrats to 'join forces' on work permit reform",
+          "summary": "The far-right Sweden Democrats have called on the Social Democrats to join together on work permit reform, with the party's migration spokesperson Jessica Stegrud describing it as \"a possible area of cooperation\" over the next four years.",
+          "link": "https://www.thelocal.se/20261211/sweden-democrats-urge-social-democrats-to-join-forces-on-work-permit-reform",
+          "source": "The Local Sweden",
+          "published": "2026-12-11T12:48:22+00:00"
+        },
         {
           "id": "1b90a4044b8fc452",
           "title": "What do we know about Sweden's 2027 budget?",
@@ -151,14 +159,6 @@
           "published": "2026-11-29T18:34:29+00:00"
         },
         {
-          "id": "3123dc381b5e3abf",
-          "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
-          "summary": "From accusations of betrayal to fears for the future, The Local's readers had strong reactions to the Centre Party's decision to back Ulf Kristersson as prime minister.",
-          "link": "https://www.thelocal.se/20261128/betrayal-beyond-comprehension-readers-react-to-swedens-centre-party-u-turn",
-          "source": "The Local Sweden",
-          "published": "2026-11-28T15:31:19+00:00"
-        },
-        {
           "id": "f246d911ea5a7a30",
           "title": "Eight ways to influence politics in Sweden without being a citizen",
           "summary": "It's easy to feel isolated from the political process, especially as a foreigner living in another country. But even if you’re not a Swedish citizen, it’s still possible for you to get involved in politics here.",
@@ -173,6 +173,22 @@
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "25fbf941875999f3",
+          "title": "Sweden Democrats urge Social Democrats to 'join forces' on work permit reform",
+          "summary": "The far-right Sweden Democrats have called on the Social Democrats to join together on work permit reform, with the party's migration spokesperson Jessica Stegrud describing it as \"a possible area of cooperation\" over the next four years.",
+          "link": "https://www.thelocal.se/20261211/sweden-democrats-urge-social-democrats-to-join-forces-on-work-permit-reform",
+          "source": "The Local Sweden",
+          "published": "2026-12-11T12:48:22+00:00"
+        },
+        {
+          "id": "e3c0b27d1ba82560",
+          "title": "Sweden's Migration Agency criticised (again) for 'unacceptable' waiting times",
+          "summary": "Stuck in the queue for Swedish citizenship or residence permits? You're not alone, and the country's top watchdog has again sharply rebuked the Migration Agency for its \"slow and passive\" processing of applications.",
+          "link": "https://www.thelocal.se/20261211/swedens-migration-agency-criticised-again-for-unacceptable-waiting-times",
+          "source": "The Local Sweden",
+          "published": "2026-12-11T11:23:41+00:00"
+        },
         {
           "id": "3ea9258ce214c507",
           "title": "Sweden's 2027 refugee placements: Where 1,600 new arrivals will live",
@@ -246,14 +262,6 @@
           "published": "2026-11-18T09:36:24+00:00"
         },
         {
-          "id": "fd10e806e98c4f1f",
-          "title": "Social Democrats offer work permit overhaul in 135-point pitch to Centre Party",
-          "summary": "The Social Democrats have promised the Centre Party to scrap the restrictive work permit rules brought in by the Tidö government and bring an end to 'talent deportations' as part of a new 'strict but reasonable migration policy'.",
-          "link": "https://www.thelocal.se/20261116/social-democrats-promise-to-liberalise-swedens-work-permit-rules",
-          "source": "The Local Sweden",
-          "published": "2026-11-16T14:17:50+00:00"
-        },
-        {
           "id": "cddb62533fa4f6ff",
           "title": "How integration policies are becoming more stringent across Europe",
           "summary": "Citizenship policy is increasingly used by governments in rich countries to define migrants’ “integration expectations,” according to a landmark report on international migration.",
@@ -268,14 +276,6 @@
           "link": "https://www.thelocal.se/20261113/explained-when-do-you-have-to-leave-sweden-to-change-permit-type",
           "source": "The Local Sweden",
           "published": "2026-11-13T10:02:13+00:00"
-        },
-        {
-          "id": "3e83e45b9f9b0fbc",
-          "title": "Blame game over dwindling chance to stop Sweden's unfair deportations",
-          "summary": "A bitter blame game has erupted between leading Left Party and Centre Party MPs, with each accusing the other of squandering a chance to stop unfair deportations by blocking a Magdalena Andersson government.",
-          "link": "https://www.thelocal.se/20261113/blame-game-over-missed-chance-to-stop-swedens-unfair-deportations",
-          "source": "The Local Sweden",
-          "published": "2026-11-13T08:46:42+00:00"
         },
         {
           "id": "62c4e21729994d21",
