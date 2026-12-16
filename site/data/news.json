@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-16T01:59:02.902997+00:00",
+  "generated_at": "2026-12-16T13:23:33.159415+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "80cd3b9615ee9e6c",
+          "title": "OPINION: Most MPs want a fast track to Swedish citizenship. So make it happen",
+          "summary": "The fight for transitional rules is over, but there’s a majority in the Swedish parliament for a fast track to citizenship. Parties on opposite sides of the divide should work together to make it happen, argues James Savage.",
+          "link": "https://www.thelocal.se/20261216/opinion-most-mps-want-a-fast-track-to-swedish-citizenship-so-make-it-happen",
+          "source": "The Local Sweden",
+          "published": "2026-12-16T07:14:47+00:00"
+        },
         {
           "id": "37246108ce010fa8",
           "title": "Sweden's Centre Party admits it will now be 'tough' to deliver on citizenship pledge",
@@ -157,14 +165,6 @@
           "link": "https://www.thelocal.se/20261130/swedens-centre-right-leaders-promise-cooperative-government-for-growth-and-welfare",
           "source": "The Local Sweden",
           "published": "2026-11-30T12:04:59+00:00"
-        },
-        {
-          "id": "f246d911ea5a7a30",
-          "title": "Eight ways to influence politics in Sweden without being a citizen",
-          "summary": "It's easy to feel isolated from the political process, especially as a foreigner living in another country. But even if you’re not a Swedish citizen, it’s still possible for you to get involved in politics here.",
-          "link": "https://www.thelocal.se/20241108/eight-ways-to-get-involved-in-politics-in-sweden-without-being-a-citizen",
-          "source": "The Local Sweden",
-          "published": "2024-11-08T05:39:37+00:00"
         }
       ]
     },
@@ -173,6 +173,14 @@
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "80cd3b9615ee9e6c",
+          "title": "OPINION: Most MPs want a fast track to Swedish citizenship. So make it happen",
+          "summary": "The fight for transitional rules is over, but there’s a majority in the Swedish parliament for a fast track to citizenship. Parties on opposite sides of the divide should work together to make it happen, argues James Savage.",
+          "link": "https://www.thelocal.se/20261216/opinion-most-mps-want-a-fast-track-to-swedish-citizenship-so-make-it-happen",
+          "source": "The Local Sweden",
+          "published": "2026-12-16T07:14:47+00:00"
+        },
         {
           "id": "0090a89d87b057be",
           "title": "Sweden's migration minister: The work permit salary threshold 'is set high today'",
@@ -324,14 +332,6 @@
           "link": "https://www.thelocal.se/20261109/why-is-it-taking-five-years-to-develop-language-tests-for-swedish-citizenship",
           "source": "The Local Sweden",
           "published": "2026-11-09T12:38:45+00:00"
-        },
-        {
-          "id": "23927a707d8aa20f",
-          "title": "Sweden Democrat leader backs 'open Swedishness' amid high-profile party clash",
-          "summary": "Sweden Democrat leader Jimmie Åkesson has waded into an ongoing internal party row over what defines Swedish identity.",
-          "link": "https://www.thelocal.se/20261030/sweden-democrat-leader-backs-open-swedishness-amid-high-profile-party-clash",
-          "source": "The Local Sweden",
-          "published": "2026-10-30T11:47:15+00:00"
         }
       ]
     },
