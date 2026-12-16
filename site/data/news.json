@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-15T04:36:33.790801+00:00",
+  "generated_at": "2026-12-16T01:59:02.902997+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "37246108ce010fa8",
+          "title": "Sweden's Centre Party admits it will now be 'tough' to deliver on citizenship pledge",
+          "summary": "The Centre Party has admitted that it will be difficult for it deliver on its pledge to bring back transitional arrangements for Swedish citizenship, as it now has to follow the same government line as the other right-wing parties.",
+          "link": "https://www.thelocal.se/20261215/swedens-centre-party-admits-it-will-now-be-tough-to-deliver-on-citizenship-pledge",
+          "source": "The Local Sweden",
+          "published": "2026-12-15T10:16:43+00:00"
+        },
+        {
+          "id": "452ec0d73142edb9",
+          "title": "Sweden's Centre Party is polling at its lowest level since the 1960s",
+          "summary": "Sweden's Centre Party has lost half of its voters since the election following its government U-turn, a new poll suggests.",
+          "link": "https://www.thelocal.se/20261215/swedens-centre-party-is-polling-at-its-lowest-level-since-the-1960s",
+          "source": "The Local Sweden",
+          "published": "2026-12-15T08:23:47+00:00"
+        },
         {
           "id": "ffdcf85754194f34",
           "title": "'I'm not going to give up': Swedish Greens to keep fighting for fair citizenship rules",
@@ -143,22 +159,6 @@
           "published": "2026-11-30T12:04:59+00:00"
         },
         {
-          "id": "9fb1f84b58e703cd",
-          "title": "What will a new Kristersson-led government mean for foreigners in Sweden?",
-          "summary": "Will Ulf Kristersson's next government be Alliance 3 – a return to the pro-business, pro-immigration approach of the government Sweden had between 2006 and 2014 – or will it be Tidö 2, with yet another round of anti-immigration legislation? Here's what we know so far.",
-          "link": "https://www.thelocal.se/20261130/what-will-a-new-kristersson-led-government-mean-for-foreigners-in-sweden",
-          "source": "The Local Sweden",
-          "published": "2026-11-30T09:57:30+00:00"
-        },
-        {
-          "id": "e031b6d69204d848",
-          "title": "Social Democrats' Magdalena Andersson says she has no plans to resign",
-          "summary": "The Social Democrats' leader Magdalena Andersson has vowed to continue as leader following her failure to form a government despite the parties that backed her in the election winning a majority.",
-          "link": "https://www.thelocal.se/20261130/no-current-plans-for-social-democrat-leader-magdalena-andersson-to-resign",
-          "source": "The Local Sweden",
-          "published": "2026-11-30T09:47:03+00:00"
-        },
-        {
           "id": "f246d911ea5a7a30",
           "title": "Eight ways to influence politics in Sweden without being a citizen",
           "summary": "It's easy to feel isolated from the political process, especially as a foreigner living in another country. But even if you’re not a Swedish citizen, it’s still possible for you to get involved in politics here.",
@@ -173,6 +173,22 @@
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "0090a89d87b057be",
+          "title": "Sweden's migration minister: The work permit salary threshold 'is set high today'",
+          "summary": "Sweden's new migration minister, Benjamin Dousa, has pledged to review the salary threshold for work permits, warning that it is set high, ignores regional wage differences and risks preventing companies from recruiting the staff they need.",
+          "link": "https://www.thelocal.se/20261215/swedens-migration-minister-the-work-permit-salary-threshold-is-set-high-today",
+          "source": "The Local Sweden",
+          "published": "2026-12-15T13:34:03+00:00"
+        },
+        {
+          "id": "37246108ce010fa8",
+          "title": "Sweden's Centre Party admits it will now be 'tough' to deliver on citizenship pledge",
+          "summary": "The Centre Party has admitted that it will be difficult for it deliver on its pledge to bring back transitional arrangements for Swedish citizenship, as it now has to follow the same government line as the other right-wing parties.",
+          "link": "https://www.thelocal.se/20261215/swedens-centre-party-admits-it-will-now-be-tough-to-deliver-on-citizenship-pledge",
+          "source": "The Local Sweden",
+          "published": "2026-12-15T10:16:43+00:00"
+        },
         {
           "id": "ffdcf85754194f34",
           "title": "'I'm not going to give up': Swedish Greens to keep fighting for fair citizenship rules",
@@ -316,22 +332,6 @@
           "link": "https://www.thelocal.se/20261030/sweden-democrat-leader-backs-open-swedishness-amid-high-profile-party-clash",
           "source": "The Local Sweden",
           "published": "2026-10-30T11:47:15+00:00"
-        },
-        {
-          "id": "22255470e04d312f",
-          "title": "What would it take for Swedish Migration Agency to freeze 'teen deportations'?",
-          "summary": "The Swedish Migration Agency will not freeze the controversial deportations of young adults – yet.",
-          "link": "https://www.thelocal.se/20261030/what-would-it-take-for-swedish-migration-agency-to-freeze-teen-deportations",
-          "source": "The Local Sweden",
-          "published": "2026-10-30T10:20:58+00:00"
-        },
-        {
-          "id": "ea1299c0f9e79f2b",
-          "title": "'He's the reason I'm here': Dad fights to stay in Sweden with baby son",
-          "summary": "A committed father was left 'speechless' by a Swedish Migration Court decision saying moving to 'visa-free visits' from the UK would not unduly affect his relationship with his one-year-old son. He is fighting the deportation order with a second appeal.",
-          "link": "https://www.thelocal.se/20261029/hes-the-reason-im-here-british-dad-fights-to-stay-in-sweden-with-baby-son",
-          "source": "The Local Sweden",
-          "published": "2026-10-29T11:17:25+00:00"
         }
       ]
     },
