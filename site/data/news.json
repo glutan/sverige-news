@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-17T04:57:25.285433+00:00",
+  "generated_at": "2026-12-17T12:33:09.971234+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "b2fe2bf2825589d0",
+          "title": "Swedish minister wants cannabis legalised and Systembolaget abolished",
+          "summary": "Sweden's new minister for rural affairs, Hanna Mattsson Wagenius of the Centre Party, told Swedish public radio on Thursday that she believes cannabis and polygamy should be legalised.",
+          "link": "https://www.thelocal.se/20261217/swedish-minister-wants-cannabis-legalised-and-systembolaget-abolished",
+          "source": "The Local Sweden",
+          "published": "2026-12-17T09:23:46+00:00"
+        },
         {
           "id": "80cd3b9615ee9e6c",
           "title": "OPINION: Most MPs want a fast track to Swedish citizenship. So make it happen",
@@ -157,14 +165,6 @@
           "link": "https://www.thelocal.se/20261130/swedish-mps-elect-outgoing-pm-ulf-kristersson-as-new-prime-minister",
           "source": "The Local Sweden",
           "published": "2026-11-30T13:25:34+00:00"
-        },
-        {
-          "id": "38992e2f5d06e5d8",
-          "title": "Sweden's centre-right leaders promise 'cooperative government for growth and welfare'",
-          "summary": "Moderate Party leader Ulf Kristersson, who was voted back in as prime minister on Monday, has pledged to make his four-party coalition 'a cooperative government for growth and welfare'.",
-          "link": "https://www.thelocal.se/20261130/swedens-centre-right-leaders-promise-cooperative-government-for-growth-and-welfare",
-          "source": "The Local Sweden",
-          "published": "2026-11-30T12:04:59+00:00"
         }
       ]
     },
@@ -173,6 +173,14 @@
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "36fcb5407ba5701e",
+          "title": "Swedish migration minister vows to help 'track changers' facing deportation",
+          "summary": "Swedish Migration Minister Benjamin Dousa has promised to, in the near future, present a solution that would allow so-called 'track changers' to stay in Sweden.",
+          "link": "https://www.thelocal.se/20261217/swedish-migration-minister-vows-to-help-track-changers-facing-deportation",
+          "source": "The Local Sweden",
+          "published": "2026-12-17T11:59:37+00:00"
+        },
         {
           "id": "80cd3b9615ee9e6c",
           "title": "OPINION: Most MPs want a fast track to Swedish citizenship. So make it happen",
@@ -316,14 +324,6 @@
           "link": "https://www.thelocal.se/20261113/explained-when-do-you-have-to-leave-sweden-to-change-permit-type",
           "source": "The Local Sweden",
           "published": "2026-11-13T10:02:13+00:00"
-        },
-        {
-          "id": "62c4e21729994d21",
-          "title": "Sweden changes constitution to allow revoking citizenship of dual nationals",
-          "summary": "Sweden's parliament has approved a constitutional change to allow the citizenship of dual nationals to be revoked if they obtained it fraudulently or were convicted of crimes threatening national interests.",
-          "link": "https://www.thelocal.se/20261112/sweden-changes-constitution-to-allow-revoking-citizenship-of-dual-nationals",
-          "source": "The Local Sweden",
-          "published": "2026-11-12T09:46:23+00:00"
         },
         {
           "id": "426379a8c4657105",
