@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:16:06.565121+00:00",
+  "generated_at": "2026-12-19T11:36:47.142932+00:00",
   "categories": [
     {
       "id": "politics",
@@ -174,6 +174,14 @@
       "count": 20,
       "articles": [
         {
+          "id": "3458ae5b44ff5384",
+          "title": "Who receives and who gives out the EU's 80,000 blue cards?",
+          "summary": "The EU gave out 80,000 blue cards last year, but which country gives out the most and which nationalities receive them?",
+          "link": "https://www.thelocal.se/20261219/who-receives-and-who-gives-out-the-eus-80000-blue-cards",
+          "source": "The Local Sweden",
+          "published": "2026-12-19T09:46:23+00:00"
+        },
+        {
           "id": "f96fe2ec6945544f",
           "title": "Swedish dad blames immigration system as pregnant wife is hospitalised in Brazil",
           "summary": "A pregnant woman who was forced to go back to Brazil to reapply for a Swedish residence permit is now in hospital with suspected pre-eclampsia, her husband has told The Local.",
@@ -308,14 +316,6 @@
           "link": "https://www.thelocal.se/20261120/no-idea-why-foreigners-in-sweden-face-investigations-into-revoking-permanent-residency",
           "source": "The Local Sweden",
           "published": "2026-11-20T14:42:10+00:00"
-        },
-        {
-          "id": "23e15b7858629170",
-          "title": "Swedish Migration Agency rolls out new logo with coat of arms",
-          "summary": "Wondering where that red arc went? The Swedish Migration Agency's old logo is history, as it moves to put its new logo, featuring the agency's connection to the Swedish state, in more places.",
-          "link": "https://www.thelocal.se/20261119/swedish-migration-agency-rolls-out-new-logo-with-coat-of-arms",
-          "source": "The Local Sweden",
-          "published": "2026-11-19T17:37:02+00:00"
         },
         {
           "id": "8b83372aab07b25e",
