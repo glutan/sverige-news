@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-21T04:28:23.465434+00:00",
+  "generated_at": "2026-12-21T14:29:22.237487+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "2bb893010517cace",
+          "title": "Sweden Democrats warn government against softening work permit rules",
+          "summary": "Sweden Democrat leader Jimmie Åkesson has criticised government plans to soften work permit rules and put in place more protections against so-called 'teen deportations', warning the ruling Moderate Party against a return to its former liberal migration policy.",
+          "link": "https://www.thelocal.se/20261221/sweden-democrats-attack-government-plans-to-soften-work-permit-rules",
+          "source": "The Local Sweden",
+          "published": "2026-12-21T11:07:34+00:00"
+        },
         {
           "id": "2f1993e63a04f787",
           "title": "Who are Sweden's new ministers?",
@@ -157,14 +165,6 @@
           "link": "https://www.thelocal.se/20261203/gothenburgs-red-green-coalition-cuts-ties-with-centre-party-over-national-right-wing-shift",
           "source": "The Local Sweden",
           "published": "2026-12-03T09:41:47+00:00"
-        },
-        {
-          "id": "d648b3411e5b21bd",
-          "title": "Swedish 'Centre Party sources' say secret shift to the right was planned before election",
-          "summary": "Several anonymous Centre Party sources have told Swedish newspaper Aftonbladet that a key party figure was strategising for a Sweden Democrat-dependent government as early as the spring.",
-          "link": "https://www.thelocal.se/20261202/swedish-centre-party-sources-say-secret-shift-to-the-right-was-planned-before-election",
-          "source": "The Local Sweden",
-          "published": "2026-12-02T15:34:29+00:00"
         }
       ]
     },
@@ -173,6 +173,22 @@
       "label": "Immigration & Citizenship",
       "count": 20,
       "articles": [
+        {
+          "id": "42f4ae712007722b",
+          "title": "Opinion: Hooray, I'm becoming half Swedish",
+          "summary": "Every immigrant life comes with its own set of milestones. A looming anniversary reminds The Local's James Savage just how Swedish he has become – and just how un-Swedish he remains.",
+          "link": "https://www.thelocal.se/20261221/opinion-hooray-im-becoming-half-swedish",
+          "source": "The Local Sweden",
+          "published": "2026-12-21T11:42:06+00:00"
+        },
+        {
+          "id": "2bb893010517cace",
+          "title": "Sweden Democrats warn government against softening work permit rules",
+          "summary": "Sweden Democrat leader Jimmie Åkesson has criticised government plans to soften work permit rules and put in place more protections against so-called 'teen deportations', warning the ruling Moderate Party against a return to its former liberal migration policy.",
+          "link": "https://www.thelocal.se/20261221/sweden-democrats-attack-government-plans-to-soften-work-permit-rules",
+          "source": "The Local Sweden",
+          "published": "2026-12-21T11:07:34+00:00"
+        },
         {
           "id": "3458ae5b44ff5384",
           "title": "Who receives and who gives out the EU's 80,000 blue cards?",
@@ -294,14 +310,6 @@
           "published": "2026-11-30T09:57:30+00:00"
         },
         {
-          "id": "ead70abdfcf15e67",
-          "title": "Opinion: The little-known changes that could lead to Sweden's next talent exodus",
-          "summary": "The news that permanent residents are now being subject to a growing number of reviews of their status is just the latest example of Sweden plunging immigrants into uncertainty. It's not just bad for immigrants, it's bad for business, argues James Savage.",
-          "link": "https://www.thelocal.se/20261127/opinion-the-little-known-changes-that-could-lead-to-swedens-next-talent-exodus",
-          "source": "The Local Sweden",
-          "published": "2026-11-27T13:38:55+00:00"
-        },
-        {
           "id": "b3761e75a8ec21da",
           "title": "What should you do if you're told your Swedish permanent residency could be revoked?",
           "summary": "More and more foreigners living in Sweden are getting letters saying their permanent residency permits are under investigation for possible revocation. Here's what to do if you get a letter.",
@@ -316,14 +324,6 @@
           "link": "https://www.thelocal.se/20261120/no-idea-why-foreigners-in-sweden-face-investigations-into-revoking-permanent-residency",
           "source": "The Local Sweden",
           "published": "2026-11-20T14:42:10+00:00"
-        },
-        {
-          "id": "8b83372aab07b25e",
-          "title": "EXPLAINED: Who could lose Swedish citizenship after new constitution changes?",
-          "summary": "The Swedish parliament voted to amend Sweden's constitution to enable authorities to strip dual citizens of their Swedish citizenship in certain situations. Do we know what they are?",
-          "link": "https://www.thelocal.se/20261118/explained-who-could-lose-swedish-citizenship-after-new-constitution-changes",
-          "source": "The Local Sweden",
-          "published": "2026-11-18T09:36:24+00:00"
         },
         {
           "id": "426379a8c4657105",
