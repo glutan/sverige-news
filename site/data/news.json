@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:39:26.430067+00:00",
+  "generated_at": "2026-12-23T17:03:36.437274+00:00",
   "categories": [
     {
       "id": "politics",
@@ -174,6 +174,14 @@
       "count": 20,
       "articles": [
         {
+          "id": "f6d9c56056bc3905",
+          "title": "Swedish National Audit Office slams Migration Agency's anti-corruption controls",
+          "summary": "The Swedish National Audit office has sharply criticised the Migration Agency's efforts to prevent misconduct in its case handling.",
+          "link": "https://www.thelocal.se/20261223/swedish-national-audit-office-slams-migration-agencys-anti-corruption-controls",
+          "source": "The Local Sweden",
+          "published": "2026-12-23T11:39:25+00:00"
+        },
+        {
           "id": "42f4ae712007722b",
           "title": "Opinion: Hooray, I'm becoming half Swedish",
           "summary": "Every immigrant life comes with its own set of milestones. A looming anniversary reminds The Local's James Savage just how Swedish he has become – and just how un-Swedish he remains.",
@@ -300,14 +308,6 @@
           "link": "https://www.thelocal.se/20261201/getting-weaker-every-day-seriously-ill-briton-awaits-deportation-from-sweden",
           "source": "The Local Sweden",
           "published": "2026-12-01T07:39:10+00:00"
-        },
-        {
-          "id": "9fb1f84b58e703cd",
-          "title": "What will a new Kristersson-led government mean for foreigners in Sweden?",
-          "summary": "Will Ulf Kristersson's next government be Alliance 3 – a return to the pro-business, pro-immigration approach of the government Sweden had between 2006 and 2014 – or will it be Tidö 2, with yet another round of anti-immigration legislation? Here's what we know so far.",
-          "link": "https://www.thelocal.se/20261130/what-will-a-new-kristersson-led-government-mean-for-foreigners-in-sweden",
-          "source": "The Local Sweden",
-          "published": "2026-11-30T09:57:30+00:00"
         },
         {
           "id": "b3761e75a8ec21da",
