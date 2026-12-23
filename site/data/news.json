@@ -1,11 +1,27 @@
 {
-  "generated_at": "2026-12-23T01:58:36.770417+00:00",
+  "generated_at": "2026-12-23T08:39:26.430067+00:00",
   "categories": [
     {
       "id": "politics",
       "label": "National Politics & Law",
       "count": 20,
       "articles": [
+        {
+          "id": "7290968b94dbb702",
+          "title": "Centre Party minister 'disgusted' by own past blog posts on incest and age of consent",
+          "summary": "Sweden's new rural affairs minister, Hanna Mattsson Wagenius of the Centre Party, is in hot water over a series of controversial views she expressed on her blog in the late 2000s and early 2010s.",
+          "link": "https://www.thelocal.se/20261223/centre-party-minister-disgusted-by-own-past-blog-posts-on-incest-and-age-of-consent",
+          "source": "The Local Sweden",
+          "published": "2026-12-23T08:18:22+00:00"
+        },
+        {
+          "id": "27c56ecf7265edf1",
+          "title": "Sweden freezes 4.4 billion kronor in foreign aid payments for 2027",
+          "summary": "The Swedish government is freezing 4.4 billion kronor in foreign aid core funding, Svenska Dagbladet (SvD) reports",
+          "link": "https://www.thelocal.se/20261223/sweden-freezes-4-4-billion-kronor-in-foreign-aid-payments-for-2027",
+          "source": "The Local Sweden",
+          "published": "2026-12-23T07:57:57+00:00"
+        },
         {
           "id": "2bb893010517cace",
           "title": "Sweden Democrats warn government against softening work permit rules",
@@ -149,22 +165,6 @@
           "link": "https://www.thelocal.se/20261204/trade-minister-benjamin-dousa-appointed-swedens-new-migration-minister",
           "source": "The Local Sweden",
           "published": "2026-12-04T08:40:43+00:00"
-        },
-        {
-          "id": "7782d989029954cb",
-          "title": "What is the 'Danish model' of political agreements Sweden wants to copy?",
-          "summary": "Denmark’s 150-year-old tradition of cross-party political agreements allows parties to strike deals that apply across governments and across political blocs. Sweden's PM says he wants to emulate the system. How does it work, and what are the pros and cons?",
-          "link": "https://www.thelocal.se/20261203/what-is-the-danish-model-of-political-agreements",
-          "source": "The Local Sweden",
-          "published": "2026-12-03T12:02:20+00:00"
-        },
-        {
-          "id": "6534a9b33e49d7f5",
-          "title": "Gothenburg's red-green coalition cuts ties with Centre Party over national right-wing shift",
-          "summary": "The centre-left coalition governing Gothenburg has ended its cooperation with the Centre Party after the latter at the national level decided to join a government which is likely to be dependent on the Sweden Democrats.",
-          "link": "https://www.thelocal.se/20261203/gothenburgs-red-green-coalition-cuts-ties-with-centre-party-over-national-right-wing-shift",
-          "source": "The Local Sweden",
-          "published": "2026-12-03T09:41:47+00:00"
         }
       ]
     },
