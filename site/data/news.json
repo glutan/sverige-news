@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:47:25.326864+00:00",
+  "generated_at": "2026-12-30T20:34:59.726603+00:00",
   "categories": [
     {
       "id": "politics",
@@ -453,14 +453,6 @@
           "published": "2023-11-08T04:20:32+00:00"
         },
         {
-          "id": "e8336302502e9d08",
-          "title": "TRAVEL: Number of daily trains between Oslo and Gothenburg to double",
-          "summary": "The number of daily train departures between the Norwegian capital of Oslo and the Swedish city of Gothenburg will double this winter, rail company Vy announced Thursday.",
-          "link": "https://www.thelocal.se/20230915/travel-number-of-daily-trains-between-oslo-and-gothenburg-to-double",
-          "source": "The Local Sweden",
-          "published": "2023-09-15T11:55:49+00:00"
-        },
-        {
           "id": "9e6b0a8384e74606",
           "title": "How to have a cheap holiday in Sweden this summer",
           "summary": "Things are looking better in the Swedish economy, but many households are still feeling the pinch. No matter the size of your budget, you don't have to miss out on all the fun this summer.",
@@ -499,6 +491,14 @@
           "link": "https://www.thelocal.se/20181029/the-biggest-fire-disaster-in-swedish-history-gothenburg-disco",
           "source": "The Local Sweden",
           "published": "2018-10-29T15:26:14+00:00"
+        },
+        {
+          "id": "d72f7534dff902e9",
+          "title": "Where to watch the New Year's Eve fireworks in Sweden",
+          "summary": "New Year's Eve in Sweden means one thing: fireworks. Here are The Local's suggestions for where to watch them across the country, from Stockholm and Gothenburg to Umeå, Uppsala and elsewhere.",
+          "link": "https://www.thelocal.se/20171228/where-to-watch-the-new-years-eve-fireworks-in-sweden",
+          "source": "The Local Sweden",
+          "published": "2017-12-28T05:59:00+00:00"
         }
       ]
     }
